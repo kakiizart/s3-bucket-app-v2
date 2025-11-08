@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+.vscode/
+.DS_Store
+
+# prevent secrets leaking
+.env
+apps/*/.env
+.env.local
+.env.*.local
+
+# build & archive junk
+*.zip
