@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Cloud Storage Manager — Select & Upload</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>S3 Bucket App V2 <span class="logo">🪣</span></h1>
+      <p class="muted">Create buckets & upload files (DEV mode using service role key).</p>
+
+      <section class="card">
+        <h2>1. Create New Bucket</h2>
+        <input id="bucketName" type="text" placeholder="e.g., travel-photos" />
+        <button id="btnCreateBucket" class="primary">Create Bucket</button>
+        <div id="createStatus" class="status" aria-live="polite"></div>
+      </section>
+
+      <section class="card">
+        <h2>2. Select Bucket & Upload</h2>
+        <div class="row">
+          <select id="bucketSelect">
+            <option value="">-- Select a Bucket --</option>
+          </select>
+          <button id="btnRefresh">⟳ Refresh</button>
+        </div>
+
+        <div id="dropZone" class="dropzone" tabindex="0">
+          <strong>Drag & Drop Images Here</strong>
+          <div class="muted">PNG, JPG, JPEG, GIF, WEBP</div>
+          <div class="or">or</div>
+          <label class="picker">
+            <input id="fileInput" type="file" multiple accept="image/*" hidden />
+            <span class="btn">Choose Files</span>
+          </label>
+        </div>
+
+        <button id="btnUpload" class="primary">Upload Selected Files</button>
+
+        <div id="uploadStatus" class="status"></div>
+        <div id="studioLink" class="studio-link"></div>
+
+        <div id="uploadedList" class="grid"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

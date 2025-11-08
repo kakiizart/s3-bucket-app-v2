@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Cloud Storage Manager — Create Bucket</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>S3 Bucket App V2 <span class="logo">🪣</span></h1>
+      <p class="muted">Create buckets (DEV mode using service role key).</p>
+
+      <section class="card">
+        <h2>1. Create New Bucket</h2>
+        <input id="bucketName" type="text" placeholder="e.g., travel-photos" />
+        <button id="btnCreateBucket" class="primary">Create Bucket</button>
+
+        <div id="status" class="status" aria-live="polite"></div>
+        <div id="studioLink" class="studio-link"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

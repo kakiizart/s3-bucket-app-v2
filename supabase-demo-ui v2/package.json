@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "scripts": {
+    "build:all": "npm --prefix apps/create-bucket run build && npm --prefix apps/dropzone run build && npm --prefix apps/gallery run build",
+    "preview:all": "concurrently -n BUCKET,DROPZONE,GALLERY -c green,cyan,magenta \"npm --prefix apps/create-bucket run preview\" \"npm --prefix apps/dropzone run preview\" \"npm --prefix apps/gallery run preview\""
+  }
+}
