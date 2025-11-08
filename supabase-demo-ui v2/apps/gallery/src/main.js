@@ -3,6 +3,7 @@
 // Uses service-role (admin) for bucket ops & uploads (DEV ONLY).
 // Uses anon client for public reads if you toggle public; otherwise we use signed URLs.
 
+import "./style.css";
 import { createClient } from "@supabase/supabase-js";
 import { supabase as anonClient } from "../lib/supabaseBrowserClient.js";
 

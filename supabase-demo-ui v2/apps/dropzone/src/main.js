@@ -1,6 +1,7 @@
 // apps/dropzone/src/main.js
 // DEV-ONLY demo: create bucket + upload images into selected bucket.
 
+import "./style.css";
 import { createClient } from "@supabase/supabase-js";
 import { supabase as anonClient } from "../lib/supabaseBrowserClient.js";
 

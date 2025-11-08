@@ -2,6 +2,7 @@
 // DEV-ONLY: creates buckets using service-role key in the front end.
 // Do not ship this pattern to production.
 
+import "./style.css";
 import { createClient } from "@supabase/supabase-js";
 import { supabase as anonClient } from "../lib/supabaseBrowserClient.js"; // parity
 
